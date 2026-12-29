@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/csmeifter/grocery-prices/releases/latest/download/GroceryPrices.apk"><b>Download for Android</b></a> &nbsp; <a href="https://github.com/csmeifter/grocery-prices/releases/latest/download/GroceryPrices.ipa"><b>Download for iPhone</b></a><br>
+  <a href="https://github.com/chicodsmelo/grocery-prices/releases/latest/download/GroceryPrices.apk"><b>Download for Android</b></a> &nbsp; <a href="https://github.com/chicodsmelo/grocery-prices/releases/latest/download/GroceryPrices.ipa"><b>Download for iPhone</b></a><br>
   Version 1.4, for Android 8 or newer and iOS 17 or newer
 </p>
 
@@ -34,7 +34,7 @@ The app isn't in the App Store or on Google Play.
 
 ### Android
 
-1. Download [GroceryPrices.apk](https://github.com/csmeifter/grocery-prices/releases/latest/download/GroceryPrices.apk) on your phone, and open it.
+1. Download [GroceryPrices.apk](https://github.com/chicodsmelo/grocery-prices/releases/latest/download/GroceryPrices.apk) on your phone, and open it.
 2. Android asks whether your browser may install apps. Allow it, then go back.
 3. Tap Install. You can take the permission away again afterwards.
 
@@ -44,13 +44,13 @@ To update, install the newer file over the old one. Your prices stay.
 
 **You have to sign the app yourself.** An iPhone doesn't install an unsigned app.
 
-1. Download [GroceryPrices.ipa](https://github.com/csmeifter/grocery-prices/releases/latest/download/GroceryPrices.ipa).
+1. Download [GroceryPrices.ipa](https://github.com/chicodsmelo/grocery-prices/releases/latest/download/GroceryPrices.ipa).
 2. Sign it with your own Apple ID or certificate, in the signing app you already use.
 3. Install it on your iPhone.
 
 With a free Apple ID the signature lasts 7 days. Sign the app again after that, with the same Apple ID and over the old one, and your prices stay.
 
-Only the files from this page are the originals. Their SHA-256 is on the [release page](https://github.com/csmeifter/grocery-prices/releases/latest).
+Only the files from this page are the originals. Their SHA-256 is on the [release page](https://github.com/chicodsmelo/grocery-prices/releases/latest).
 
 ## Your data
 
@@ -58,7 +58,7 @@ Without an account, your prices stay on your phone. With one, a copy is kept in 
 
 ## Owner
 
-© 2026 [csmeifter](https://github.com/csmeifter). All rights reserved.
+© 2026 [csmeifter](https://github.com/chicodsmelo). All rights reserved.
 
 You may install the app on your own devices. You may not copy its code or design, sell it, publish it under another name, or remove the owner's name. See [LICENSE](LICENSE).
 
