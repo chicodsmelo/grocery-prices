@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/csmeifter/grocery-prices/releases/latest/download/GroceryPrices.ipa"><b>Download GroceryPrices.ipa</b></a><br>
-  Version 1.4 for iPhone, iOS 17 or newer
+  <a href="https://github.com/csmeifter/grocery-prices/releases/latest/download/GroceryPrices.apk"><b>Download for Android</b></a> &nbsp; <a href="https://github.com/csmeifter/grocery-prices/releases/latest/download/GroceryPrices.ipa"><b>Download for iPhone</b></a><br>
+  Version 1.4, for Android 8 or newer and iOS 17 or newer
 </p>
 
 <p align="center">
@@ -30,7 +30,19 @@
 
 ## Install it
 
-**You have to sign the app yourself.** It isn't in the App Store, and an iPhone doesn't install an unsigned app.
+The app isn't in the App Store or on Google Play.
+
+### Android
+
+1. Download [GroceryPrices.apk](https://github.com/csmeifter/grocery-prices/releases/latest/download/GroceryPrices.apk) on your phone, and open it.
+2. Android asks whether your browser may install apps. Allow it, then go back.
+3. Tap Install. You can take the permission away again afterwards.
+
+To update, install the newer file over the old one. Your prices stay.
+
+### iPhone
+
+**You have to sign the app yourself.** An iPhone doesn't install an unsigned app.
 
 1. Download [GroceryPrices.ipa](https://github.com/csmeifter/grocery-prices/releases/latest/download/GroceryPrices.ipa).
 2. Sign it with your own Apple ID or certificate, in the signing app you already use.
@@ -38,7 +50,7 @@
 
 With a free Apple ID the signature lasts 7 days. Sign the app again after that, with the same Apple ID and over the old one, and your prices stay.
 
-Only the file from this page is the original. Its SHA-256 is on the [release page](https://github.com/csmeifter/grocery-prices/releases/latest).
+Only the files from this page are the originals. Their SHA-256 is on the [release page](https://github.com/csmeifter/grocery-prices/releases/latest).
 
 ## Your data
 
